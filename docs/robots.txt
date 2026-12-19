@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /go/
+Sitemap: https://shayko14-eng.github.io/ai-beivrit/sitemap.xml
